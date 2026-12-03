@@ -22,7 +22,7 @@ Actualmente estoy preparando y documentando varios proyectos personales y acadé
 
 * 🔲 [**Matriz LED 8x8**](https://github.com/pablomontoro5/MatrizLED_Keypad_ESP8266) - Proyecto con Arduino, teclado matricial 4x4 y comunicación Wi-Fi mediante ESP8266.  
   Proyecto colaborativo con [@pablomontoro5](https://github.com/pablomontoro5)
-* 💣 **Réplica de efectos de una bomba de Counter-Strike: Global Offensive** - Proyecto basado en Arduino con pantallas, buzzers y efectos LED.
+* 💣 [**Réplica de efectos de una bomba de Counter-Strike: Global Offensive**](https://github.com/davidlw04/Proyecto-Arduino-Bomba-CSGO) - Proyecto basado en Arduino con teclado, pantalla, altavoces y efectos LED.
 * ⌚ **Pulsera biométrica basada en IMU** - Trabajo de Fin de Grado relacionado con investigación y desarrollo de una pulsera biométrica.
 
 ## 🛠️ Tecnologías e intereses
