@@ -14,7 +14,7 @@ Desempeñé mis prácticas en el área de Tecnologías de la Información y la C
 
 ## 🚀 Proyectos
 
-### 🔲 [**Matriz LED 8x8**](https://github.com/pablomontoro5/MatrizLED_Keypad_ESP8266)
+### 🔲 [**Matriz LED 8x8**](https://github.com/davidlw04/MatrizLED_Keypad_ESP8266)
 
 Proyecto con un ESP8266, teclado matricial 4x4, pantalla OLED I2C y comunicación mediante Wi-Fi, donde se permite pintar una matriz led 8x8 con diferentes colores vía web o empleando un cursor. Proyecto colaborativo con [@pablomontoro5](https://github.com/pablomontoro5).
 
